@@ -1,6 +1,5 @@
 use std::env;
 use std::fs;
-use std::collections::HashMap;
 
 fn main() {
     let filename = env::args()
@@ -14,7 +13,7 @@ fn main() {
     println!("Part 2: {}", part2(&input));
 }
 
-fn part1(input: &str) -> i32 {   
+fn part1(input: &str) -> i32 {
     return 0;
 }
 
