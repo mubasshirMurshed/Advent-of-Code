@@ -13,10 +13,10 @@ fn main() {
     println!("Part 2: {}", part2(&input));
 }
 
-fn part1(input: &str) -> i32 {
+fn part1(input: &str) -> usize {
     return 0;
 }
 
-fn part2(input: &str) -> i32 {
+fn part2(input: &str) -> usize {
     return 0;
 }
